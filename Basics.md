@@ -18,4 +18,4 @@ Speeds and distances are measured in Roblox's unit of measurement, studs. One st
 Unless specifically stated (like [[the player's jump | Player##Jump]]), all physics are Roblox's default physics. That means the same gravity, movement speed and jump velocity.
 
 # Weighting & RNG
-All chances and weights are purely hypothetical. They are obtained through observation, and may not be fully accurate.
+All chances and weights in this guide are purely hypothetical. They are obtained through observation, and may not be fully accurate.
