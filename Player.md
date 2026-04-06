@@ -5,19 +5,19 @@ Multiple variables come into play when handling the player.
 
 | **Variable** | Default Value | Use |
 | :--- | :--- | :--- |
-| **Health** | 100 | How much damage the player can take until they [die](#Death). |
+| **Health** | 100 | How much damage the player can take until they [die](##Death). |
 | **Max_Health** | 100 | How high **Health** can be. |
 | **Star_Shield** | 0 | The amount of star shield a player has. It's like extra health. |
 | **Movement_Speed** | 15 | The player's movement speed in studs. |
 
 # Movement
 ## Walking
-Walking is handled by Roblox's default avatar system. The higher **Movement_Speed** is, the faster you walk.
+Walking is handled by Roblox's default avatar system. The higher **Movement_Speed** is, the faster you walk. Inversely, the lower **Movement_Speed** is, the slower you walk.
 
 ## Jumping
 Jumping is disabled for most of the game.
 
-* In [[The Mines | Floors#The Mines]], jumping is only enabled when actively running from [[Seek]] (and not in the minecart), and in [[The Dam | Floors#The Mines##The Dam]] once Seek's animation is finished playing.
+* In [[The Mines | Floors#The Mines]], jumping is only enabled when actively running from [[Seek]] (and not in the minecart), or in [[The Dam | Floors#The Mines##The Dam]] (once Seek's animation is finished playing).
 * In [[The Lobby]], jumping is enabled (with much lower gravity), and it uses Roblox's default jump.
 * In any other case, jumping is entirely disabled without the use of the [[Admin Panel]].
 
@@ -37,6 +37,11 @@ Roblox's default health bar is disabled all throughout the game.
 
 ## God Mode
 God Mode can be enabled through various methods, such as the Admin Panel or [[Glitch Cubes | Items#Glitch Cubes]]. When God Mode is enabled, you are not able to take damage or die.
+
+## Death
+When **Health** is less than or equal to 0, the player dies. A death animation plays, and you are greeted by either [[Guiding Light]], [[Curious Light]] or nobody depending on which [[floor | Floors]] you died on.
+
+To other players, when a player dies they ragdoll.
 
 # Camera
 In The Lobby, the camera is locked in third person. During normal gameplay (and not in cutscenes), the camera is locked in first person. Cutscenes disable the player's camera movement. Here are the values for the camera.
