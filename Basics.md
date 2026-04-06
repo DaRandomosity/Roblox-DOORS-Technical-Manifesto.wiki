@@ -3,7 +3,7 @@ There are various variables and constants in DOORS that play different roles whe
 | ***Constant*** / **Variable** | Default Value | Use |
 | :--- | :--- | :--- |
 | ***Seed*** | N/A | The game's seed, used to predict randomness. |
-| **Movement_Speed** | 16 | Any given [[player]]'s movement speed. |
+| **Movement_Speed** | 15 | Any given [[player]]'s movement speed. |
 | **Room_Number** | 0 | The furthest opened door. |
 
 # Seeds
