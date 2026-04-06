@@ -1,0 +1,50 @@
+The player is the character you control when playing DOORS.
+
+# Variables
+Multiple variables come into play when handling the player.
+
+| **Variable** | Default Value | Use |
+| :--- | :--- | :--- |
+| **Health** | 100 | How much damage the player can take until they [die](#Death). |
+| **Max_Health** | 100 | How high **Health** can be. |
+| **Star_Shield** | 0 | The amount of star shield a player has. It's like extra health. |
+| **Movement_Speed** | 15 | The player's movement speed in studs. |
+
+# Movement
+## Walking
+Walking is handled by Roblox's default avatar system. The higher **Movement_Speed** is, the faster you walk.
+
+## Jumping
+Jumping is disabled for most of the game.
+
+* In [[The Mines | Floors#The Mines]], jumping is only enabled when actively running from [[Seek]] (and not in the minecart), and in [[The Dam | Floors#The Mines##The Dam]] once Seek's animation is finished playing.
+* In [[The Lobby]], jumping is enabled (with much lower gravity), and it uses Roblox's default jump.
+* In any other case, jumping is entirely disabled without the use of the [[Admin Panel]].
+
+# Health
+The health system is pretty similar to Roblox's default health system, but with some slight tweaks.
+
+## Health System
+**Health** is capped by **Max_Health**, meaning that it can not exceed **Max_Health**.
+
+## Health Bar
+The health bar displays how much health you have left. It only appears when **Star_Shield** is 0 and **Health** is less than **Max_Health**. Whenever **Health** changes, the health bar smoothly tweens its size to reflect your new health.
+
+Roblox's default health bar is disabled all throughout the game.
+
+## Star Shield
+**Star_Shield** acts as extra health for the player.
+
+## God Mode
+God Mode can be enabled through various methods, such as the Admin Panel or [[Glitch Cubes | Items#Glitch Cubes]]. When God Mode is enabled, you are not able to take damage or die.
+
+# Camera
+In The Lobby, the camera is locked in third person. During normal gameplay (and not in cutscenes), the camera is locked in first person. Cutscenes disable the player's camera movement. Here are the values for the camera.
+
+| **Location** | Min_Zoom | Max_Zoom | Locked_First_Person
+| :--- | :--- | :--- | :--- |
+| The Lobby | ??? | ??? | False
+| Normal Gameplay | N/A | N/A | True
+
+## Speed
+The higher **Movement_Speed** is past the default value, the higher the camera's field of view is. However, this is capped at 8 speed past the default. That means, in the case that the default **Movement_Speed** is 15, the field of view increase stops at 23 speed.
