@@ -34,6 +34,7 @@ The health bar displays how much health you have left. It doesn't appear as long
 1. **Star_Shield** is equal to 0.
 2. **Health** is equal to **Max_Health**.
 3. **Max_Health** is equal to 100.
+
 In any other case, the health bar is visible. Whenever **Health** changes, the health bar smoothly tweens its size to reflect your new health.
 
 Roblox's default health bar is disabled all throughout the game.
