@@ -7,9 +7,9 @@ There are various variables and constants in DOORS that play different roles whe
 | **Room_Number** | 0 | The furthest opened door. |
 
 # Seeds
-DOORS is a roguelite, meaning that every run is different from the last. The game uses a 7-digit seed to handle the randomness through Roblox's native `Random.new(seed)`. This function takes a number (the seed) and can give you results based on the given number, ensuring that the game is always the same when using the same seed. Unless specifically stated, every instance of randomness in this guide uses the game's seed. If no seed is given upon starting a run, a random one is generated.
+DOORS is a roguelite, meaning that every run is different from the last. The game uses a 7-digit seed to handle the randomness through Roblox's native `Random.new(seed)`. This function takes a number (the seed) and outputs numerical results based on that initial number, ensuring that the game is always the same when using the same seed. Unless specifically stated otherwise, every instance of randomness in this guide uses the game's seed. If no seed is given upon starting a run, a random one is generated.
 
-> _Note: Using custom seeds is a feature that was added in [[The Content Update]]. Before this update, seeds were not even viewable, meaning all seeds from before The Content Update are lost._
+> _Note: Using custom seeds is a feature that was added in [[The Content Update]]. Before this update, seeds were not even viewable, meaning all seeds from before The Content Update are lost media._
 
 # Measurements
 Speeds and distances are measured in Roblox's unit of measurement, studs. One stud roughly equates to 0.28 meters, meaning 16 studs (the player's default walking speed) is 4.48 meters.
