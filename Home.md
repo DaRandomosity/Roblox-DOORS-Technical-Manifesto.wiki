@@ -1,6 +1,6 @@
 Welcome to the [Roblox DOORS](https://www.roblox.com/games/6516141723/DOORS) Technical Manifesto!
 
-If you've ever wanted to know how Roblox DOORS (which will hereby referred to simply as "DOORS") functions under the hood, whether it's [[how the rooms are generated | Procedural Room Generation]], how [ The Figure ] is able to hear you, or how [[Seek]] actually chases, you've come to the right place.
+If you've ever wanted to know how Roblox DOORS (which will hereby referred to simply as "DOORS") functions under the hood, whether it's [[how the rooms are generated | Procedural Room Generation]], how [[ The Figure ]] is able to hear you, or how [[Seek]] actually chases, you've come to the right place.
 
 The aim of this manifesto is to describe how DOORS functions. This manifesto is intended to be read in order of the pages, so you might not understand previously established information if you don't read through it as intended.
 
